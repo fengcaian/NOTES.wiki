@@ -1,0 +1,15 @@
+
+DOM结构优化：
+1、保证简洁清晰的html结构，避免多余的标签
+2、使用H5的语义化标签，保证结构清晰，同事利于SEO
+3、避免过于复杂的页面嵌套
+4、尽量使用SPA，动态按需加载
+DOM操作优化：
+1、使用innerHTML代替DOM操作
+2、使用vue等性能较好的框架
+3、减少使用jquery等DOM操作库
+HTTP优化：
+1、css在head中引入，js在body后引入
+2、使用gulp\webpack构建工具，拆分压缩较大的js\css文件
+3、图片合并，使用sprite,压缩图片
+4、合理使用本地缓存，如sessionStorage\localStorage，如数据字典可以放入本地缓存[数据库存储]，如果使用angular,可以做成一个服务（service）[没有存在数据库里面，不需要修改的]
